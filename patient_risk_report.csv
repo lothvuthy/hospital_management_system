@@ -1,0 +1,2 @@
+assessment_id,patient_id,assessed_at,risk_score,risk_level,flagged_condition
+1,1,2026-12-04 13:24:39.136585,1.0,critical,"Hypertension, Abnormal Heart Rate, Low SpO2, Hyperglycemia"
